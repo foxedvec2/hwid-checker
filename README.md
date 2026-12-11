@@ -1,5 +1,5 @@
 # foxed's hwid checker
-[download latest release](https://github.com/foxedvec2/hwid-checker/releases/latest)
+[download](https://github.com/foxedvec2/hwid-checker/releases/latest)
 
 simple and effective windows hardware checker,
 open source and free to use,
